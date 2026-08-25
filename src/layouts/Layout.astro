@@ -43,9 +43,11 @@ import Analytics from '@vercel/analytics/astro';
     <!-- Performance & Theme -->
     <meta name="theme-color" content="#0D493C" />
     <meta name="format-detection" content="telephone=no" />
+    
+    <!-- Vercel Web Analytics -->
+    <Analytics />
   </head>
   <body>
     <slot />
-    <Analytics />
   </body>
 </html>
