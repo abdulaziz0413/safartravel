@@ -1,0 +1,45 @@
+---
+// TrustStrip: Floating stats & experience credentials from safartravel.uz
+const metrics = [
+  {
+    val: "25 000",
+    plus: "+",
+    title: "Mamnun ziyoratchi",
+    desc: "Biz bilan Umra amalini to‘liq bajarganlar"
+  },
+  {
+    val: "17",
+    plus: "+ Yil",
+    title: "Aviatsiya tajribasi",
+    desc: "To‘g‘ridan-to‘g‘ri qulay reyslar va hamkorlik"
+  },
+  {
+    val: "50",
+    plus: "+",
+    title: "Hamkor mehmonxona",
+    desc: "Makka va Madinada Haramga eng yaqin joylar"
+  },
+  {
+    val: "20",
+    plus: "+",
+    title: "Malakali ellikboshi",
+    desc: "Tajribali ulamolar va doimiy shifokorlar"
+  }
+];
+---
+
+<section class="trust-strip-section" aria-labelledby="strip-title">
+  <div class="container">
+    <div class="metrics-royal-grid">
+      {metrics.map((m) => (
+        <div class="metric-royal-card">
+          <div class="metric-big-val">
+            {m.val}<span>{m.plus}</span>
+          </div>
+          <div class="metric-royal-title">{m.title}</div>
+          <div class="metric-royal-sub">{m.desc}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

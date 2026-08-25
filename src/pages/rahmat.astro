@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Arizangiz qabul qilindi — Safar Travel"
+  description="Arizangiz muvaffaqiyatli qabul qilindi. Mutaxassisimiz 20 daqiqa ichida siz bilan bog‘lanadi."
+>
+  <Header />
+
+  <main id="main-content" style="padding-block: clamp(48px, 8vw, 96px);">
+    <div class="container-narrow">
+      <div style="background: #FFFFFF; border: 1.5px solid var(--gold-border); border-radius: var(--radius-lg); padding: clamp(32px, 5vw, 56px); text-align: center; box-shadow: var(--shadow-card);">
+        
+        <div style="width: 72px; height: 72px; background: var(--gold-btn-gradient); color: #162420; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 20px; box-shadow: var(--shadow-gold-glow);">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <h1 style="font-size: clamp(1.85rem, 4vw, 2.5rem); font-weight: 900; color: var(--emerald-primary); margin-bottom: 12px;">
+          Arizangiz muvaffaqiyatli qabul qilindi!
+        </h1>
+        
+        <p style="font-size: 1.0625rem; color: var(--text-muted); max-width: 520px; margin-inline: auto; margin-bottom: 28px; line-height: 1.65;">
+          Safar Travel mutaxassisi <strong>20 daqiqa ichida</strong> siz bilan bog‘lanib, yaqin parvoz reyslari, qulay mehmonxonalar va safar dasturi bo‘yicha to‘liq ma’lumot beradi.
+        </p>
+
+        <a href="/" class="btn-gold-luxury" style="display: inline-flex; width: auto; min-width: 240px;">
+          <span>Bosh sahifaga qaytish</span>
+        </a>
+
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

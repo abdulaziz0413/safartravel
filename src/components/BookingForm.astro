@@ -1,0 +1,65 @@
+---
+// MasterBooking: Final luxury lead capture form from safartravel.uz
+---
+
+<section class="master-booking-section" id="ariza" aria-labelledby="booking-main-title">
+  <div class="container">
+    <div class="booking-royal-box">
+      <div class="section-center-head" style="margin-bottom: 24px;">
+        <span class="gold-eyebrow">Hoziroq rejalashtiring</span>
+        <h2 id="booking-main-title" class="section-title-grand" style="font-size: clamp(1.85rem, 3.8vw, 2.5rem);">
+          Umra ziyoratiga <em>ariza qoldiring</em>
+        </h2>
+        <p class="section-sub-lead">
+          Ma’lumotlaringizni qoldiring — mutaxassisimiz 20 daqiqa ichida siz bilan bog‘lanib, yaqin reyslar, bo‘sh o‘rinlar va mehmonxonalar bo‘yicha to‘liq ma’lumot beradi.
+        </p>
+      </div>
+
+      <form id="main-booking-form" class="luxury-form" action="/rahmat" method="GET">
+        <div style="display: grid; grid-template-columns: 1fr; gap: 14px;">
+          <div class="input-wrap">
+            <label for="book-name" style="color: var(--emerald-primary);">Ismingiz</label>
+            <input
+              type="text"
+              id="book-name"
+              name="name"
+              placeholder="Ismingizni kiriting"
+              autocomplete="name"
+              style="background-color: var(--sand-card); color: var(--ink-primary); border-color: var(--sand-border);"
+              required
+            />
+          </div>
+
+          <div class="input-wrap">
+            <label for="book-phone" style="color: var(--emerald-primary);">Telefon raqamingiz</label>
+            <input
+              type="tel"
+              id="book-phone"
+              name="phone"
+              placeholder="+998 90 123 45 67"
+              autocomplete="tel"
+              style="background-color: var(--sand-card); color: var(--ink-primary); border-color: var(--sand-border);"
+              required
+            />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-gold-luxury" style="min-height: 58px; font-size: 1.125rem; margin-top: 8px;">
+          <span>Arizani yuborish</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+
+        <div style="display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 0.8125rem; color: var(--text-muted); margin-top: 4px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--gold-dark);">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+          <span>🔒 Ma’lumotlaringiz maxfiy saqlanadi. Mutaxassisimiz <strong>20 daqiqa</strong> ichida bog‘lanadi.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>

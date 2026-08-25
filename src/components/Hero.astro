@@ -1,0 +1,123 @@
+---
+// Hero: Atmospheric Masterpiece Hero with Deep Emerald & Gold Luxury Lighting
+---
+
+<section class="hero-masterpiece" aria-labelledby="hero-main-title">
+  <div class="container hero-content-grid">
+    
+    <!-- LEFT: Royal Credentials, Grand Headline, Value Lead, 3 Checklist Points -->
+    <div class="hero-left-col">
+      <div class="hero-glow-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        <span>Rasmiy litsenziyalangan Umra turoperatori (Din ishlari qo‘mitasi)</span>
+      </div>
+
+      <h1 id="hero-main-title" class="hero-title-grand">
+        Muborak Umra safariga <span>eng go‘zal va xotirjam qadam</span>
+      </h1>
+
+      <p class="hero-desc-lead">
+        Umra shunchaki safar emas, bu qalb orzusi va ulug‘ ibodatdir. 25 000+ ziyoratchi ishonchini qozongan Safar Travel bilan har bir qadamda yuqori darajadagi g‘amxo‘rlik va xotirjamlikni his etasiz.
+      </p>
+
+      <ul class="hero-key-checklist" aria-label="Asosiy qulayliklar">
+        <li class="hero-check-item">
+          <span class="check-badge-gold">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </span>
+          <span>To‘g‘ridan-to‘g‘ri qulay aviaqatnovlar (Toshkent — Jidda / Madina)</span>
+        </li>
+        <li class="hero-check-item">
+          <span class="check-badge-gold">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </span>
+          <span>Haramga piyoda 150–300m eng yaqin 4-5★ mehmonxonalar va 3 mahal taom</span>
+        </li>
+        <li class="hero-check-item">
+          <span class="check-badge-gold">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+          </span>
+          <span>5L Zamzam suvi, brendli nimcha, sifatli sayohat sumkasi va qo‘llanma bepul</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- RIGHT: Luxury Lead Form Box + Kaaba Visual Arch -->
+    <div class="hero-right-stack">
+      <div class="luxury-lead-box" id="hero-quick-form">
+        <div class="lead-box-header">
+          <h3>Safar narxi va bo‘sh joylarni bilish</h3>
+          <p>Telefon raqamingizni qoldiring, mutaxassisimiz 20 daqiqada siz bilan bog‘lanadi.</p>
+        </div>
+
+        <form id="hero-lead-form" class="luxury-form" action="/rahmat" method="GET">
+          <div class="input-wrap">
+            <label for="hero-name">Ismingiz</label>
+            <input
+              type="text"
+              id="hero-name"
+              name="name"
+              placeholder="Ismingizni kiriting"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="input-wrap">
+            <label for="hero-phone">Telefon raqamingiz</label>
+            <input
+              type="tel"
+              id="hero-phone"
+              name="phone"
+              placeholder="+998 90 123 45 67"
+              autocomplete="tel"
+              required
+            />
+          </div>
+
+          <button type="submit" class="btn-gold-luxury" style="width: 100%; margin-top: 6px;">
+            <span>Umra arizasini qoldirish</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+
+          <div style="display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.775rem; color: rgba(250, 247, 240, 0.75); margin-top: 4px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--gold-primary); flex-shrink: 0;">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+            <span>🔒 Ma’lumotlaringiz maxfiy saqlanadi. 20 daqiqada bog‘lanamiz.</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="hero-arch-photo">
+        <picture>
+          <source srcset="/images/hero-kaaba.avif" type="image/avif" />
+          <source srcset="/images/hero-kaaba.webp" type="image/webp" />
+          <img
+            src="/images/hero-kaaba.webp"
+            alt="Masjid al-Haram va Kaaba — Safar Travel"
+            width="1024"
+            height="768"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
+      </div>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,101 @@
+---
+// HotelsShowcase: Luxury 5★ and 4★ hotels with verified walking distances from safartravel.uz
+const hotels = [
+  {
+    city: "Makka",
+    name: "Swissôtel Makkah",
+    stars: "★★★★★",
+    dist: "Haramgacha 150 metr",
+    walk: "Piyoda 3 daqiqa",
+    note: "Clock Tower majmuasida joylashgan, Haramga to‘g‘ridan-to‘g‘ri qulay kirish yo‘lagiga ega premium mehmonxona."
+  },
+  {
+    city: "Makka",
+    name: "Address Hotel Makkah",
+    stars: "★★★★★",
+    dist: "Haramgacha 300 metr",
+    walk: "Piyoda 5 daqiqa",
+    note: "Hashamatli 5★ xizmat, keng va shinam xonalar, boy milliy shved stoli hamda Haramga juda yaqin masofa."
+  },
+  {
+    city: "Madina",
+    name: "Sebal Al Masi",
+    stars: "★★★★",
+    dist: "Masjid an-Nabaviygacha 120 metr",
+    walk: "Piyoda 3 daqiqa",
+    note: "Payg‘ambarimiz (s.a.v.) masjidlariga bir necha qadam masofada joylashgan qulay va xotirjam mehmonxona."
+  },
+  {
+    city: "Madina",
+    name: "Waqf Al Safi",
+    stars: "★★★★",
+    dist: "Masjid an-Nabaviygacha 200 metr",
+    walk: "Piyoda 4 daqiqa",
+    note: "Oilaviy sharoitlar, o‘zbekcha mazali 3 mahal issiq taomlar va ziyoratchilar uchun barcha qulayliklar."
+  },
+  {
+    city: "Makka",
+    name: "Al Ebaa Hotel",
+    stars: "★★★★",
+    dist: "Haramgacha 600 metr",
+    walk: "Piyoda 10 daqiqa",
+    note: "Sokin va qulay hududda joylashgan, toza va yorug‘ xonalar hamda doimiy transport ko‘magi."
+  },
+  {
+    city: "Makka",
+    name: "Taj Park Hotel",
+    stars: "★★★★",
+    dist: "Haramgacha 1.2 km",
+    walk: "Maxsus avtobusda 13 daqiqa",
+    note: "Qulay iqtisodiy variant, Haramga 24/7 qatnovchi zamonaviy avtobus transferi bilan ta’minlangan."
+  }
+];
+---
+
+<section class="hotels-showcase-section" id="mehmonxonalar" aria-labelledby="hotels-main-title">
+  <div class="container">
+    <div class="section-center-head">
+      <span class="gold-eyebrow">Mehmonxonalar</span>
+      <h2 id="hotels-main-title" class="section-title-grand">
+        Shinam va <em>Haramga eng yaqin</em> mehmonxonalar
+      </h2>
+      <p class="section-sub-lead">
+        Umrada mehmonxonaning joylashuvi juda muhim — ayniqsa ota-onalar va yoshi kattalar uchun. Uzoq yo‘l charchatadi, shuning uchun biz har bir mehmonxonaning aniq masofasini taqdim etamiz.
+      </p>
+    </div>
+
+    <div class="hotels-royal-grid">
+      {hotels.map((h) => (
+        <div class="hotel-luxury-card">
+          <div class="hotel-card-top">
+            <div>
+              <div class="hotel-stars">{h.stars}</div>
+              <h3 class="hotel-card-name">{h.name}</h3>
+            </div>
+            <span class="hotel-city-pill">{h.city}</span>
+          </div>
+
+          <div class="hotel-card-body">
+            <div class="hotel-dist-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>{h.dist}</span>
+            </div>
+
+            <div class="hotel-walk-time">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: var(--gold-primary);">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span><strong>{h.walk}</strong></span>
+            </div>
+
+            <p class="hotel-card-note">{h.note}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

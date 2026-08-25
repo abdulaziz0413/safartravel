@@ -1,0 +1,51 @@
+---
+// GuidesSection: Verified scholars & ellikboshilar from safartravel.uz
+const guides = [
+  {
+    name: "Ismoilov Zoirjon qori Abdulvohid",
+    role: "Bosh ellikboshi",
+    bio: "Imom-xatib va islomshunos. Toshkent Islom instituti (Imom Buxoriy ma'hadi) hamda Misrdagi Al-Azhar universiteti bitiruvchisi. 25+ yillik diniy xizmat tajribasi, 3 000 dan ortiq ziyoratchiga yo‘lboshchilik qilgan."
+  },
+  {
+    name: "Asatov Rustam Tashpulatovich",
+    role: "Guruh rahbari",
+    bio: "Misr Al-Azhar universiteti bitiruvchisi. Arab tili mutaxassisi, mohir xattot va sinxron tarjimon. Arab va rus tillarida mukammal so‘zlashadi. 2022 yildan buyon Safar Travel safarlarida boshchilik qiladi."
+  },
+  {
+    name: "Nuriddinov Nodirbek Qurbonbek o‘g‘li",
+    role: "Tarixshunos ustoz",
+    bio: "Islom sivilizatsiyasi «Allomalar merosi» bitiruvchisi. Islom tarixi va Payg‘ambarimiz (s.a.v.) siyratlari bo‘yicha chuqur bilim sohibi. Saudiya Arabistonida 5 000 dan ortiq ziyoratchiga xizmat ko‘rsatgan."
+  },
+  {
+    name: "Abdurahmonov Abdurahmon Shavkat o‘g‘li",
+    role: "Guruh rahbari",
+    bio: "«Nurul Islom» masjidi imom yordamchisi bo‘lib faoliyat yuritgan. Safar davomida har bir ziyoratchining sharoiti va ibodatini to‘g‘ri ado etishida 24/7 g‘amxo‘rlik ko‘rsatuvchi fidoyi guruh rahbari."
+  }
+];
+---
+
+<section class="scholars-section" id="ellikboshilar" aria-labelledby="scholars-main-title">
+  <div class="container">
+    <div class="section-center-head">
+      <span class="gold-eyebrow">Guruh rahbarlari</span>
+      <h2 id="scholars-main-title" class="section-title-grand">
+        Ma’naviy mazmunli safar, <em>malakali ellikboshilar</em>
+      </h2>
+      <p class="section-sub-lead">
+        Ilmli va tajribali ulamolar bilan ziyorat qiling. Har bir ibodat amali, niyat va duolar o‘zbek tilida sodda va tushunarli tarzda o‘rgatiladi.
+      </p>
+    </div>
+
+    <div class="scholars-cards-grid">
+      {guides.map((g) => (
+        <div class="scholar-card">
+          <div class="scholar-top-row">
+            <h3 class="scholar-name">{g.name}</h3>
+            <span class="scholar-role-tag">{g.role}</span>
+          </div>
+          <p class="scholar-bio-text">{g.bio}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

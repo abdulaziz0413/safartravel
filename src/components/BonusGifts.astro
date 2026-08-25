@@ -1,0 +1,56 @@
+---
+// BonusGifts: 3 free VIP gifts from safartravel.uz
+const bonuses = [
+  {
+    cls: "c1",
+    num: "01",
+    title: "Nimcha va sayohat sumkasi",
+    desc: "Safar Travel brendli, ziyoratda juda qulay bo‘lgan maxsus sifatli nimcha va yengil sayohat sumkasi."
+  },
+  {
+    cls: "c2",
+    num: "02",
+    title: "5 litr Zam-zam suvi",
+    desc: "Har bir ziyoratchi uchun maxsus qadoqlangan, muborak 5 litrlik asl Zam-zam suvi sovg‘a qilinadi."
+  },
+  {
+    cls: "c3",
+    num: "03",
+    title: "Umra qo‘llanma kitobchasi",
+    desc: "Barcha ziyorat amallari, niyatlar va duo matnlari o‘zbek tilida jamlangan maxsus qo‘llanma kitobcha."
+  }
+];
+---
+
+<section class="bonuses-royal-section" aria-labelledby="bonuses-main-title">
+  <div class="container">
+    <div class="section-center-head">
+      <span class="gold-eyebrow">Sovg‘alar</span>
+      <h2 id="bonuses-main-title" class="section-title-grand">
+        Ziyoratchilarimiz uchun <em>bepul bonuslar</em>
+      </h2>
+      <p class="section-sub-lead">
+        Safaringiz yanada qulay va xotirjam o‘tishi uchun har bir ziyoratchiga maxsus sovg‘alar to‘plamini taqdim etamiz.
+      </p>
+    </div>
+
+    <div class="bonuses-royal-grid">
+      {bonuses.map((b) => (
+        <div class={`bonus-royal-box ${b.cls}`}>
+          <div>
+            <span class="bonus-index">{b.num}</span>
+            <h3 class="bonus-name">{b.title}</h3>
+            <p class="bonus-detail">{b.desc}</p>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; font-weight: 800; opacity: 0.95; margin-top: 20px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span>Har bir ziyoratchiga bepul beriladi</span>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
