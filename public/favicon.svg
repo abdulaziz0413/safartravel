@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
-  <rect width="32" height="32" rx="8" fill="#0D493C"/>
-  <path d="M16 6 L24 13 L24 25 L8 25 L8 13 Z" fill="none" stroke="#C9A85D" stroke-width="1.75" stroke-linejoin="round"/>
-  <path d="M13 25 L13 18 L19 18 L19 25" fill="#C9A85D"/>
-  <circle cx="16" cy="11" r="2" fill="#C9A85D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0A221C"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#D4AF37" stroke-width="2" stroke-opacity="0.4"/>
+  <!-- Gold flight trail -->
+  <path d="M10 32 L46 32" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  <!-- Gold Airplane icon -->
+  <g transform="translate(34, 20) scale(0.9)">
+    <path d="M12 2 L14 8 L22 13 L22 15 L14 13 L14 19 L17 21 L17 23 L12 21.5 L7 23 L7 21 L10 19 L10 13 L2 15 L2 13 L10 8 Z" fill="url(#goldGrad)"/>
+  </g>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E8BA"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#A8831E"/>
+    </linearGradient>
+  </defs>
 </svg>
